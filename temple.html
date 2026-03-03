@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gauri Shankar Temple - The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    
+.heritage-nav {
+    background: linear-gradient(135deg, #e67e22, #d35400) !important; 
+    color: white !important;
+}
+.heritage-nav h3 {
+    color: #fff !important;
+}
+.quick-facts .fa-sun, .quick-facts .fa-clock {
+    color: #e67e22 !important;
+}
+.heritage-nav .map-btn-premium:hover {
+    background: #fdf2e9;
+    color: #d35400;
+}
+    </style>
+</head>
+<body class="nature-theme">
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+    <section class="details-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/Gauri\ sankar\ temple.jpeg');">
+        <div class="hero-text">
+            <h1>GAURI SHANKAR</h1>
+            <p><i class="fas fa-location-dot"></i> Khakhra River Bank, Pilibhit City</p>
+            <p class="fade-in">A 250-Year Old Spiritual Legacy. The Soul of Pilibhit's Heritage.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="details-grid">
+            <div class="main-info">
+                <h2>History & Significance</h2>
+                <p>Gauri Shankar Temple is one of the oldest and most revered temples in the Terai region. Built over 250 years ago, it is situated on the banks of the Khakhra river. The temple is dedicated to Lord Shiva and Goddess Parvati, and it serves as the cultural heart of Pilibhit city.</p>
+                <p>The Gauri Shankar Mandir in Pilibhit, located in Mohalla Khakra on the banks of the Devha and Khakra rivers, is a 250-year-old historic temple dedicated to Lord Shiva. Known for its sacred atmosphere, it features a rare Shivling, featuring an idol of Goddess Parvati. 
+<hr>
+<b>Age and Origin: </b> The temple is approximately 250 years old, situated in the Khakra locality. <br>
+<b>Discovery: </b>According to local belief, the Shivling was found by a saint, Pandit Har Prasad, who had a dream about the idol while staying in the area. <br>
+<b>Historical Construction: </b> While the deity is ancient, the large entrance gates on the eastern and southern sides were constructed by the Rohilla leader Hafiz Rahmat Khan. <br>
+<b>Cultural Significance: </b> It is a major pilgrimage site, drawing thousands of devotees during Shivratri, Raksha Bandhan, and Mondays in the month of Shravan. <br>
+<b>Management:</b>A dharamshala located near the temple was donated by Dwarika Das Banjara. <br>
+<b>Symbolism: </b>The temple represents the union of Gauri (Parvati) and Shankar (Shiva), and the Shivling is considered uniquely significant for having a face of Parvati.</p>
+                
+                <div class="quick-facts">
+                    <div class="fact-item">
+                        <i class="fas fa-sun"></i>
+                        <h4>Best Time</h4>
+                        <p>Shivratri & Shrawan Month (Highly Festive)</p>
+                    </div>
+                    <div class="fact-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Aarti Timings</h4>
+                        <p>Morning: 6:00 AM | Evening: 7:30 PM</p>
+                    </div>
+                </div>
+
+                <h3>Key Highlights</h3>
+                <ul>
+                    <li><strong>Dharmshala:</strong> Facilities for pilgrims staying from far distances.</li>
+                    <li><strong>Grand Entrance:</strong> Intricate carvings and a massive 'Ghanta' (Bell).</li>
+                    <li><strong>River View:</strong> The temple offers a peaceful view of the Khakhra river.</li>
+                    <li><strong>Festivals:</strong> Famous for the grand 'Shobha Yatra' during Shivratri.</li>
+                </ul>
+            </div>
+
+            <aside class="sidebar">
+    <div class="travel-card nav-tracker animate-up">
+        <h3><i class="fas fa-route"></i> Live Route Finder</h3>
+        <p>Get the best route from your current location to Pilibhit Tiger Reserve.</p>
+        
+        <div class="location-status active" id="locStatus">
+            <i class="fas fa-location-dot"></i> GPS Tracker Active
+        </div>
+
+        <button 
+            onclick="getDirections(28.6315, 79.8120, 'Gauri Shankar Temple')" 
+            class="map-btn-premium">
+            Open in Google Maps <i class="fas fa-map-location-dot"></i>
+        </button>
+
+        <div class="quick-links-geo">
+            <p><strong>Target:</strong> Mustafabad Main Gate</p>
+            <p id="distDisplay"><strong>Status:</strong> Tap button for Navigation</p>
+        </div>
+    </div>
+</aside>
+        </div>
+    </div>
+
+    <section class="chuka-gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Divine <span>Gallery</span></h2>
+                <p>A glimpse into the spiritual atmosphere of Gauri Shankar Temple.</p>
+            </div>
+            <div class="photo-reel">
+                <div class="reel-item">
+                    <img src="images/gaurishankiinside1.jpeg" alt="Temple Architecture">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/gauriinsdie.jpeg" alt="Evening Aarti">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/Gauri sankar temple.jpeg" alt="Devotees">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/insidegauri.jpeg" alt="Temple Architecture">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/gauri sankar 1.jpeg" alt="Evening Aarti">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/gauri123.jpeg" alt="Devotees">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/gauri6.jpeg" alt="Temple Architecture">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/Gaurishankar_mandir_pilibhit03.JPG" alt="Evening Aarti">
+                    
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

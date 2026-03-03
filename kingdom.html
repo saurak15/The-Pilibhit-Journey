@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Kingdom Resort - The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+      
+.resort-nav {
+    background: linear-gradient(135deg, #1a1a1a, #4a4a4a) !important; /* Premium Dark Gray/Black */
+    color: white !important;
+    border: 1px solid #d4af37; 
+}
+
+.resort-nav h3 {
+    color: #d4af37 !important; 
+}
+
+
+.quick-facts .fa-star, .quick-facts .fa-utensils {
+    color: #d4af37 !important;
+}
+
+
+.resort-nav .map-btn-premium {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+.resort-nav .map-btn-premium:hover {
+    background: #fff;
+    color: #d4af37;
+}
+
+.booking-engine { margin-top: 50px; }
+
+.booking-card-main {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    border-top: 5px solid #d4af37; 
+}
+
+.booking-header { margin-bottom: 25px; }
+.booking-header h3 { color: #1a1a1a; font-size: 1.5rem; }
+.booking-header p { color: #666; font-size: 0.9rem; }
+
+.booking-grid-inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.input-group-resort label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #444;
+}
+
+.input-group-resort input, .input-group-resort select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.check-btn {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    color: #d4af37;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.check-btn:hover { background: #d4af37; color: #fff; }
+
+/* Status Box */
+.status-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f0fff4; /* Light Green */
+    border: 1px solid #c6f6d5;
+    display: none; /* Hidden by default */
+}
+
+.status-box.active { display: block; animation: slideDown 0.4s ease; }
+
+.status-content { display: flex; align-items: center; gap: 20px; }
+.status-content i { font-size: 2rem; color: #38a169; }
+.status-text h4 { color: #2f855a; margin-bottom: 5px; }
+.status-text p { font-size: 0.85rem; color: #444; }
+
+.book-now-btn {
+    margin-left: auto;
+    padding: 10px 25px;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+    </style>
+</head>
+<body class="nature-theme">
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+    <section class="details-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/royalkingdom.webp');">
+        <div class="hero-text">
+            <h1>ROYAL KINGDOM RESORT</h1>
+            <p><i class="fas fa-location-dot"></i> Near PTR Entry Gate, Pilibhit</p>
+            <p class="fade-in">Experience Luxury in the Heart of the Wild. Your Premium Gateway to Nature.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="details-grid">
+            <div class="main-info">
+                <h2>Luxury Meets Wilderness</h2>
+                <p>The Royal Kingdom Sarovar Portico in Pilibhit is a modern 4-star, Roman-architecture-inspired luxury resort situated near the Pilibhit Tiger Reserve on Madhotanda Road, opened to provide eco-friendly, high-end, and comfortable lodging for wildlife enthusiasts and travelers.</p>
+                <hr>
+                <p><b>Location: </b> Situated on Madhotanda Road, Mathna Japti, approximately 20 km from Pilibhit city center and near the Tiger Reserve entry point (Mustafabad).</p>
+                <hr>
+                <p>
+                    The Royal Kingdom Sarovar Portico in Pilibhit is a 4-star, nature-focused resort near the Tiger Reserve featuring 37 premium rooms, an outdoor swimming pool, and extensive event spaces like Victoria Hall (up to 600 guests). Amenities include free Wi-Fi, multi-cuisine dining, a bar, 24-hour room service, and secure parking. 
+<hr>
+<b>Key Features & Amenities</b> <br>
+<b>Accommodation: </b>  37 well-appointed rooms with air conditioning, TVs, mini-fridges, and attached western bathrooms. <br>
+<b>Dining: </b> In-house restaurant with indoor/outdoor seating (Indian, Chinese, Italian, Mexican), a bar, and a café. <br>
+<b>Recreation: </b> Outdoor swimming pool, children's pool, and landscaped gardens. <br>
+<b>Events: </b> Victoria Hall (capacity 600) and Kitty Hall (capacity 45) for weddings and corporate events. <br>
+<b>Location: </b> Situated near the Pilibhit Tiger Reserve
+                </p>
+                <hr> <p>
+                    <b>Facilities Management & Services </b> <br>
+<b>Security: </b>24-hour front desk, security guards, and CCTV surveillance. <br>
+<b>Housekeeping: </b> Daily cleaning services. <br>
+<b>Convenience: </b>Laundry/dry cleaning services, 24-hour room service, and complimentary parking. <br>
+<b>Accessibility: </b> Elevator/lift services. <br>
+<b>Support: </b> Doctor-on-call and safari assistance
+                </p>
+                <div class="quick-facts">
+                    <div class="fact-item">
+                        <i class="fas fa-star"></i>
+                        <h4>Category</h4>
+                        <p>Luxury Eco-Resort & Spa</p>
+                    </div>
+                    <div class="fact-item">
+                        <i class="fas fa-utensils"></i>
+                        <h4>Dining</h4>
+                        <p>Multi-Cuisine Garden Restaurant</p>
+                    </div>
+                </div>
+
+                <h3>Key Amenities</h3>
+                <ul>
+                    <li><strong>Swiming Pool:</strong> Jungle view ke saath ek vishal pool area.</li>
+                    <li><strong>Luxury Suites:</strong> Aadhunik suvidhaon se bhare kamre aur balconies.</li>
+                    <li><strong>Safari Desk:</strong> Resort se hi safari booking aur guide ki suvidha.</li>
+                    <li><strong>Event Lawn:</strong> Destination weddings aur corporate parties ke liye perfect.</li>
+                </ul>
+            </div>
+
+            <aside class="sidebar">
+    <div class="travel-card nav-tracker animate-up">
+        <h3><i class="fas fa-route"></i> Live Route Finder</h3>
+        <p>Get the best route from your current location to Pilibhit Tiger Reserve.</p>
+        
+        <div class="location-status active" id="locStatus">
+            <i class="fas fa-location-dot"></i> GPS Tracker Active
+        </div>
+
+        <button 
+            onclick="getDirections(28.6410, 80.0173, 'Royal Kingdom Resort')"
+            class="map-btn-premium">
+            Open in Google Maps <i class="fas fa-map-location-dot"></i>
+        </button>
+
+        <div class="quick-links-geo">
+            <p><strong>Target:</strong> Mustafabad Main Gate</p>
+            <p id="distDisplay"><strong>Status:</strong> Tap button for Navigation</p>
+        </div>
+    </div>
+</aside>
+        </div>
+    </div>
+
+    <section class="chuka-gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Resort <span>Showcase</span></h2>
+                <p>Take a virtual tour of our premium property.</p>
+            </div>
+            <div class="photo-reel">
+                <div class="reel-item">
+                    <img src="images/royal king dom 4.webp" alt="Resort Room">
+                    
+                </div>
+                <div class="reel-item">
+                    <img src="images/royal kingdom 2.webp" alt="Swimming Pool">
+                  
+                </div>
+                <div class="reel-item">
+                    <img src="images/king1234.jpeg" alt="Dining">
+                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/kingdom124.jpeg" alt="Resort Room">
+                  
+                </div>
+                <div class="reel-item">
+                    <img src="images/kingdom125.jpeg" alt="Resort Room">
+                  
+                </div>
+                <div class="reel-item">
+                    <img src="images/king126.jpeg" alt="Resort Room">
+                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/kingdom123.jpeg" alt="Resort Room">
+                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/royal kingdom resort.webp" alt="Resort Room">
+                    
+                </div>
+                 <div class="reel-item">
+                    <img src="images/inside royal king.webp" alt="Resort Room">
+                  
+                </div>
+                <div class="reel-item">
+                    <img src="images/inside roYAL KINGDOM.jpeg" alt="Resort Room">
+                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/inside royALking5.webp" alt="Resort Room">
+                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/royalkingdom.webp" alt="Resort Room">
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="booking-engine">
+    <div class="booking-card-main">
+        <div class="booking-header">
+            <h3><i class="fas fa-concierge-bell"></i> Reserve Your Stay</h3>
+            <p>Check real-time availability for Royal Kingdom Suites</p>
+        </div>
+        
+        <form id="resortBookingForm" onsubmit="checkAvailability(event)">
+            <div class="booking-grid-inputs">
+                <div class="input-group-resort">
+                    <label>Check-In</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="input-group-resort">
+                    <label>Check-Out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="input-group-resort">
+                    <label>Room Type</label>
+                    <select id="roomType">
+                        <option value="deluxe">Deluxe Forest View (₹4,500)</option>
+                        <option value="luxury">Luxury Royal Suite (₹7,500)</option>
+                        <option value="cottage">Bamboo Eco Cottage (₹3,500)</option>
+                    </select>
+                </div>
+                <div class="input-group-resort">
+                    <label>&nbsp;</label>
+                    <button type="submit" class="check-btn">Check Availability</button>
+                </div>
+            </div>
+        </form>
+
+        <div id="availabilityStatus" class="status-box hidden">
+            <div class="status-content">
+                <i class="fas fa-check-circle"></i>
+                <div class="status-text">
+                    <h4 id="statusHeading">Rooms Available!</h4>
+                    <p id="statusDesc">Great news! We have 3 rooms left for your selected dates.</p>
+                </div>
+                <button class="book-now-btn" onclick="openBookingModal()">Book Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-slider">
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/pilibhit-tiger-reserve.webp');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/deer.jpeg');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/chukka3.jpeg');"></div>
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/chuka.jpeg');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/royalkingdom.webp');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/safari3.jpeg');"></div>
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/tiger\ reserve\ 5.webp');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/chuk3.jpeg');"></div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/chuka\ beach2.jpeg');"></div>
+    </div>
+
+    <div class="hero-content">
+    <h4 class="hero-sub-title animate-up">A SAFARI BEYOND IMAGINATION</h4>
+    <h1 class="hero-main-title animate-up">
+        Unveil the Mystery <br> of <span>The Pilibhit Journey</span>
+    </h1>
+    <p class="hero-desc animate-up">
+        Step into the wild heart of the Terai. From the roar of the Royal Tiger 
+        to the tranquil breeze of Chuka Beach—<strong>Your ultimate roadmap starts here.</strong>
+    </p>
+    <div class="hero-action-btns animate-up">
+        <button class="btn-primary-glow"><a href="booking.html"  style="text-decoration: none;">Hotel Booking</a> <i class="fas fa-compass"></i></button>
+        <button class="btn-outline-white"><a href="temple.html" style="text-decoration: none; color:white">Explore Heritage</a></button>
+    </div>
+    </div>
+</section>
+
+<section class="destinations" id="explore">
+    <div class="section-title">
+        <h2>Explore Pilibhit <span>360°</span></h2>
+        <p>From the depths of the forest to the serenity of the temples.</p>
+    </div>
+    <div class="dest-grid">
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/pilibhit-tiger-reserve.webp" alt="Tiger Reserve">
+                <span class="tag">Wildlife</span>
+            </div>
+            <div class="card-info">
+                <h3>Tiger Reserve</h3>
+                <p><i class="fas fa-location-dot"></i> National forest in Mustafabad Gate</p>
+                <div class="card-footer">
+                    <span class="price">Safari: ₹5000+</span>
+                    <a href="wildlife.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/chuka.jpeg" alt="Chuka Beach">
+                <span class="tag">Nature</span>
+            </div>
+            <div class="card-info">
+                <h3>Chuka Beach</h3>
+                <p><i class="fas fa-location-dot"></i> Pilibhit tiger Reserve in the Terai Region ,UP</p>
+                <div class="card-footer">
+                    <span class="price">₹1500+ per/day</span>
+                    <a href="chuka.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/Gauri sankar temple.jpeg" alt="Temple">
+                <span class="tag">Heritage</span>
+            </div>
+            <div class="card-info">
+                <h3>Gauri Shankar</h3>
+                <p><i class="fas fa-location-dot"></i> Mohalla Kunwar garh Dudhia Mandir Road, Pilibhit</p>
+                <div class="card-footer">
+                    <span class="price">Faith</span>
+                    <a href="temple.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/jama-masjid.jpeg" alt="Tiger Reserve">
+                <span class="tag">Heritage</span>
+            </div>
+            <div class="card-info">
+                <h3>Jama Masjid</h3>
+                <p><i class="fas fa-location-dot">Sarai Khan Area , Pilibhit </i> </p>
+                <div class="card-footer">
+                    <span class="price">Faith</span>
+                    <a href="jama_masjid.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/royalkingdom.webp" alt="Tiger Reserve">
+                <span class="tag">Hotel</span>
+            </div>
+            <div class="card-info">
+                <h3>Royal Kingdom Resort</h3>
+                <p><i class="fas fa-location-dot"></i> Madhotanda road , mathna Japti, Pilibhit</p>
+                <div class="card-footer">
+                    <span class="price">₹3000+ per/night</span>
+                    <a href="kingdom.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="dest-card">
+            <div class="card-img">
+                <img src="images/gomti udgam1.webp" alt="Tiger Reserve">
+                <span class="tag">Heritage</span>
+            </div>
+            <div class="card-info">
+                <h3>Gomti Udgam Sthal</h3>
+                <p><i class="fas fa-location-dot"> </i>Near  Madhotanda , pilibhit </p>
+                <div class="card-footer">
+                    <span class="price">Faith</span>
+                    <a href="gomti.html" class="read-more">Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="guides-section">
+    <div class="section-title">
+        <h2>Local <span>Experts</span></h2>
+        <p>Connect with people who know the jungle better than anyone else.</p>
+    </div>
+    <div class="guide-grid">
+        <div class="guide-card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200" alt="Guide">
+            <h4>Arjun Singh</h4>
+            <p>Expert Tiger Tracker</p>
+            <a href="tel:+911234567890" class="call-btn"><i class="fas fa-phone"></i> Contact</a>
+        </div>
+        <div class="guide-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200" alt="Guide">
+            <h4>Rajesh Kumar</h4>
+            <p>Bird Watching Specialist</p>
+            <a href="tel:+911234567890" class="call-btn"><i class="fas fa-phone"></i> Contact</a>
+        </div>
+        <div class="guide-card">
+            <img src="images/s.webp" alt="Guide">
+            <h4>Veer Singh</h4>
+            <p>Expert Tiger Tracker</p>
+            <a href="tel:+911234567890" class="call-btn"><i class="fas fa-phone"></i> Contact</a>
+        </div>
+        <div class="guide-card">
+            <img src="images/ss.avif" alt="Guide">
+            <h4>Sarvesh Kumar</h4>
+            <p>Bird Watching Specialist</p>
+            <a href="tel:+911234567890" class="call-btn"><i class="fas fa-phone"></i> Contact</a>
+        </div>
+    </div>
+</section>
+
+<section class="reviews-section">
+    <div class="container">
+        <div class="section-title">
+            <span class="sub-heading">Guest Experiences</span>
+            <h2>What Our <span>Travelers Say</span></h2>
+            <p>Pilibhit Tiger Reserve ke adbhut anubhav hamare yatriyon ki zubani.</p>
+        </div>
+
+        <div class="reviews-grid">
+            <div class="review-card animate-up">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <div class="rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Chuka Beach ka sunset meri zindagi ka sabse khoobsurat nazara tha. Pilibhit Journey website ne rasta aur kharcha batane mein bahut madad ki!"</p>
+                <div class="user-info">
+                    <img src="images/s.webp" alt="User">
+                    <div class="user-details">
+                        <h4>Rahul Sharma</h4>
+                        <span><i class="fas fa-check-circle"></i> Verified Explorer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card animate-up" style="animation-delay: 0.1s;">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <div class="rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="review-text">"Tiger sighting in Mahof Range was thrill beyond words. The safari booking guide on this portal is 100% accurate. Highly recommended!"</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="User">
+                    <div class="user-details">
+                        <h4>Anjali Verma</h4>
+                        <span><i class="fas fa-check-circle"></i> Solo Traveler</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card animate-up" style="animation-delay: 0.2s;">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <div class="rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Gauri Shankar temple ki shanti aur PTR ki wild trails ka combo amazing hai. This website is a complete encyclopedia for Pilibhit tourism."</p>
+                <div class="user-info">
+                    <img src="images/ss.avif" alt="User">
+                    <div class="user-details">
+                        <h4>Vikram Singh</h4>
+                        <span><i class="fas fa-check-circle"></i> Family Trip</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>

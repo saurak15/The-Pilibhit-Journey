@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    
+.contact-hero { height: 40vh; }
+
+.contact-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: -100px; 
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 5;
+}
+
+.c-card-pro {
+    background: white;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    transition: 0.4s;
+    border-bottom: 5px solid #2d6a4f;
+}
+
+.c-card-pro:hover { transform: translateY(-15px); }
+
+.icon-circle {
+    width: 70px; height: 70px;
+    background: #d8f3dc;
+    color: #2d6a4f;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; margin: 0 auto 20px;
+}
+
+.card-action {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2d6a4f;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid #2d6a4f;
+    padding: 8px 20px;
+    border-radius: 50px;
+}
+/* Premium Form Styling */
+.contact-form-premium {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(27, 67, 50, 0.08);
+}
+
+.form-badge {
+    background: #d8f3dc;
+    color: #2d6a4f;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.form-subtitle { color: #666; font-size: 0.9rem; margin-bottom: 35px; }
+
+/* Floating Label Logic */
+.floating-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.floating-input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: 2px solid #edf2f0;
+    border-radius: 15px;
+    font-family: 'Poppins';
+    font-size: 0.95rem;
+    background: #fbfdfc;
+    transition: 0.3s ease;
+}
+
+.input-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #95a5a6;
+    transition: 0.3s;
+}
+
+.floating-label {
+    position: absolute;
+    left: 45px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #95a5a6;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+/* Label Animation when active */
+.floating-input:focus ~ .floating-label,
+.floating-input:not(:placeholder-shown) ~ .floating-label {
+    top: -10px;
+    left: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #2d6a4f;
+    background: white;
+    padding: 0 8px;
+}
+
+.floating-input:focus {
+    border-color: #2d6a4f;
+    background: #ffffff;
+    box-shadow: 0 10px 20px rgba(45, 106, 79, 0.05);
+}
+
+.floating-input:focus ~ .input-icon { color: #2d6a4f; }
+
+/* Premium Button */
+.btn-submit-pro {
+    background: #1b4332;
+    color: white;
+    padding: 18px 30px;
+    border: none;
+    border-radius: 15px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.btn-submit-pro:hover {
+    background: #2d6a4f;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(27, 67, 50, 0.2);
+}
+
+/* Map Overlay */
+.map-container-pro { position: relative; }
+.map-overlay-info {
+    position: absolute;
+    top: 20px; left: 20px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    z-index: 10;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #1b4332;
+}
+
+    </style>
+</head>
+<body class="nature-theme" style="background: #ffffff;">
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+    <section class="details-hero contact-hero" style="background-image: linear-gradient(rgba(27, 67, 50, 0.8), rgba(27, 67, 50, 0.8)), url('https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51?q=80&w=1500');">
+        <div class="hero-text">
+            <h1 class="animate-up">GET IN <span>TOUCH</span></h1>
+            <p><i class="fas fa-headset"></i> Pilibhit ki yatra se juda koi bhi sawal ho? Hum haazir hain.</p>
+        </div>
+    </section>
+
+    <section class="contact-page" style="padding: 80px 0; background: #ffffff;">
+        <div class="container">
+            
+            <div class="contact-cards-grid">
+                <div class="c-card-pro animate-up">
+                    <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                    <h4>Direct Helpline</h4>
+                    <p>Emergency: <strong>112</strong></p>
+                    <p>Tourist Info: <strong>1800-180-5333</strong></p>
+                    <a href="tel:112" class="card-action">Call Now</a>
+                </div>
+
+                <div class="c-card-pro animate-up" style="animation-delay: 0.1s;">
+                    <div class="icon-circle"><i class="fas fa-envelope-open-text"></i></div>
+                    <h4>Official Mail</h4>
+                    <p>ptr-up@nic.in</p>
+                    <p>support@pilibhitjourney.com</p>
+                    <a href="mailto:ptr-up@nic.in" class="card-action">Send Email</a>
+                </div>
+
+                <div class="c-card-pro animate-up" style="animation-delay: 0.2s;">
+                    <div class="icon-circle"><i class="fas fa-map-marked-alt"></i></div>
+                    <h4>Forest HQ</h4>
+                    <p>Naveen Mandi Road,</p>
+                    <p>Pilibhit, UP 262001</p>
+                    <a href="#map" class="card-action">View Map</a>
+                </div>
+            </div>
+
+            <div class="contact-wrapper-pro">
+    <div class="contact-form-premium">
+        <div class="form-badge"><i class="fas fa-paper-plane"></i> Quick Connect</div>
+        <h3>Drop us a Message</h3>
+        <p class="form-subtitle">Hum 24 ghante ke andar aapse sampark karenge.</p>
+
+        <form id="contactForm" onsubmit="handleContact(event)">
+            <div class="input-row">
+                <div class="floating-group">
+                    <input type="text" id="name" class="floating-input" placeholder=" " required>
+                    <label class="floating-label">Your Full Name</label>
+                    <i class="fas fa-user input-icon"></i>
+                </div>
+                <div class="floating-group">
+                    <input type="email" id="email" class="floating-input" placeholder=" " required>
+                    <label class="floating-label">Email Address</label>
+                    <i class="fas fa-envelope input-icon"></i>
+                </div>
+            </div>
+
+            <div class="floating-group">
+                <select class="floating-input select-input" required>
+                    <option value="" disabled selected hidden></option>
+                    <option>Safari Booking Help</option>
+                    <option>Hotel Availability</option>
+                    <option>General Enquiry</option>
+                    <option>Feedback</option>
+                </select>
+                <label class="floating-label">Subject / Purpose</label>
+                <i class="fas fa-tag input-icon"></i>
+            </div>
+
+            <div class="floating-group">
+                <textarea class="floating-input floating-textarea" placeholder=" " rows="4" required></textarea>
+                <label class="floating-label">How can we help you today?</label>
+                <i class="fas fa-comment-dots input-icon"></i>
+            </div>
+
+            <button type="submit" class="btn-submit-pro">
+                <span>Send Message</span>
+                <div class="btn-icon"><i class="fas fa-chevron-right"></i></div>
+            </button>
+        </form>
+    </div>
+
+    
+</div>
+        </div>
+    </section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+    <script>
+        function handleContact(e) {
+            e.preventDefault();
+            alert("Thanks for your feedback");
+        }
+    </script>
+</body>
+</html>

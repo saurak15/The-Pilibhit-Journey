@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+    <section class="details-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/chuka.jpeg');">
+        <div class="hero-text">
+            <h1>CHUKA BEACH</h1>
+            <p><i class="fas fa-location-dot"></i> Sharda Sagar Dam, Mahof Range</p>
+            <p class="fade-in">Where the forest meets the water. The Mini Goa of Uttar Pradesh.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="details-grid">
+            
+            <div class="main-info">
+                <h2>Overview & History</h2>
+                <p>Chuka Beach, located between the Sharda Sagar Dam and Sharda Canal, is a man-made beach that has become the crown jewel of Pilibhit Tiger Reserve. Developed by the Forest Department, it offers a serene environment where the Sharda Sagar reservoir creates an illusion of a vast sea.</p>
+                <p>Chuka Beach in Pilibhit, located within the Pilibhit Tiger Reserve (PTR), was developed around 2002-2004 by IFS officer Ramesh Pandey to promote eco-tourism and wildlife conservation, transforming a secluded area between the Sharda Sagar Dam and forest into a popular tourist destination. Known as the "Goa of UP," it was officially opened for tourists in 2014, featuring eco-huts and treehouses. 
+<hr>
+<b>Key Historical Points of Chuka, Pilibhit: </b> <br>
+<b>Origin (2002):</b> Initiated by IFS officer Ramesh Pandey as a unique eco-tourism project in the Mahof Forest Range. <br>
+<b>Development: </b>Created to curb encroachment and protect the forest, with local villager involvement as forest protectors. <br>
+<b>Structure: </b> Developed along the Sharda Sagar Dam, turning a remote area into a scenic "beach" with forest surroundings.
+Initial <br>  <b>Infrastructure:</b>Four eco-huts and treehouses were built for tourists, funded by voluntary contributions from forest staff. <br>
+<b>Opening (2014): </b> Officially opened for tourism on November 15, 2014, by the state forest department. <br>
+<b>Part of PTR: </b> Situated within the Pilibhit Tiger Reserve (est. 2008, notified 2014), which is part of the Terai Arc Landscape.
+<br>
+<b>Renovation: </b> It has been regularly updated by the UP government to include more amenities like Tharu huts and improved jungle safari routes. <br>
+<b>Recognition: </b> Known for its quiet, natural beauty and as a key spot for spotting tigers and migratory birds, often attracting nature enthusiasts</p>
+                
+                <div class="quick-facts">
+                    <div class="fact-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Best Time</h4>
+                        <p>November to June (Pleasant weather)</p>
+                    </div>
+                    <div class="fact-item">
+                        <i class="fas fa-car"></i>
+                        <h4>Transport</h4>
+                        <p>Taxi or Private Vehicle (Nearest City: Pilibhit)</p>
+                    </div>
+                </div>
+
+                <h3>Key Attractions</h3>
+                <ul>
+                    <li><strong>Tharu Hut Accommodation:</strong> Stay in traditional eco-huts.</li>
+                    <li><strong>Boating:</strong> Experience the calm waters of the reservoir.</li>
+                    <li><strong>Bird Watching:</strong> Home to several migratory birds.</li>
+                    <li><strong>Sunset Point:</strong> The most photographic spot in Pilibhit.</li>
+                </ul>
+            </div>
+
+                        <aside class="sidebar">
+    <div class="travel-card nav-tracker animate-up">
+        <h3><i class="fas fa-route"></i> Live Route Finder</h3>
+        <p>Get the best route from your current location to Pilibhit Tiger Reserve.</p>
+        
+        <div class="location-status active" id="locStatus">
+            <i class="fas fa-location-dot"></i> GPS Tracker Active
+        </div>
+
+        <button 
+            onclick="getDirections(28.5910, 80.1120, 'Chuka Beach')" 
+            class="map-btn-premium">
+            Open in Google Maps <i class="fas fa-map-location-dot"></i>
+        </button>
+
+        <div class="quick-links-geo">
+            <p><strong>Target:</strong> Mustafabad Main Gate</p>
+            <p id="distDisplay"><strong>Status:</strong> Tap button for Navigation</p>
+        </div>
+    </div>
+</aside>
+        </div>
+
+        <section class="pricing-section container">
+    <h2>Entry Fees & Charges</h2>
+    <div class="pricing-grid">
+        <div class="price-card">
+            <i class="fas fa-user"></i>
+            <h4>Entry Fee</h4>
+            <p><strong>₹100 - ₹200</strong> per person (Approx.)</p>
+        </div>
+        <div class="price-card">
+            <i class="fas fa-car"></i>
+            <h4>Vehicle Entry</h4>
+            <p><strong>₹300 - ₹500</strong> per vehicle</p>
+        </div>
+        <div class="price-card">
+            <i class="fas fa-camera"></i>
+            <h4>Photography</h4>
+            <p><strong>₹500+</strong> for professional cameras</p>
+        </div>
+    </div>
+    <p class="note">*Note: Rates may vary for students and foreign tourists. Carry a valid ID proof.*</p>
+</section>
+
+        
+    </div>
+<section class="proximity-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Best Places to <span>Stay & Eat</span> near Chuka</h2>
+            <p>Beach ke sabse kareeb aur behtareen options.</p>
+        </div>
+
+        <div class="proximity-grid">
+            <div class="prox-card">
+                <div class="prox-img">
+                    <img src="images/chuka6.jpeg" alt="Bamboo Huts">
+                    <span class="prox-tag">Stay</span>
+                </div>
+                <div class="prox-details">
+                    <h4>Chuka Bamboo Huts</h4>
+                    <p><i class="fas fa-star"></i> 4.5 | Forest Dept. Run</p>
+                    <p class="desc">Ekdum beach ke kinare, jungle vibes ke liye best.</p>
+                    <span class="prox-price">₹4,000 / Night</span>
+                </div>
+            </div>
+
+            <div class="prox-card">
+                <div class="prox-img">
+                    <img src="images/HUT1.webp" alt="Resort">
+                    <span class="prox-tag">Stay</span>
+                </div>
+                <div class="prox-details">
+                    <h4>Tiger Den Resort</h4>
+                    <p><i class="fas fa-star"></i> 4.2 | 15km from Beach</p>
+                    <p class="desc">Mustafabad gate ke paas, luxury aur suvidhaon se bhara.</p>
+                    <span class="prox-price">₹3,500 / Night</span>
+                </div>
+            </div>
+
+            <div class="prox-card">
+                <div class="prox-img">
+                    <img src="images/restorant.jpg" alt="Food">
+                    <span class="prox-tag">Food</span>
+                </div>
+                <div class="prox-details">
+                    <h4>Chuka Eco Canteen</h4>
+                    <p><i class="fas fa-utensils"></i> Fresh Organic Meals</p>
+                    <p class="desc">Forest staff dwara banaya gaya shudh desi khana.</p>
+                    <span class="prox-price">Avg ₹250 / Person</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="chuka-gallery">
+    <div class="container">
+        <div class="section-title">
+            <h2>Experience the <span>Visual Magic</span></h2>
+            <p>Real moments captured at the Mini Goa of Pilibhit.</p>
+        </div>
+
+        <div class="photo-reel">
+            <div class="reel-item">
+                <img src="images/chuka123.jpeg" alt="Chuka Sunset">
+            </div>
+            <div class="reel-item">
+                <img src="images/chuka beach2.jpeg" alt="Bamboo Huts">
+            </div>
+            <div class="reel-item">
+                <img src="images/chukauimh.jpeg" alt="Sharda River">
+            </div>
+            <div class="reel-item">
+                <img src="images/chukka3.jpeg" alt="Jungle Trail">
+            </div>
+            <div class="reel-item">
+                <img src="images/chukadam.jpg" alt="Chuka Sunset">
+            </div>
+            <div class="reel-item">
+                <img src="images/hut1.jpeg" alt="Bamboo Huts">
+            </div>
+            <div class="reel-item">
+                <img src="images/chuka7.webp" alt="Sharda River">
+            </div>
+            <div class="reel-item">
+                <img src="images/chuka2.jpeg" alt="Jungle Trail">
+            </div>
+        </div>
+        <div class="gallery-cta">
+            <a href="gallery.html" class="btn-outline-green">View All Memories <i class="fas fa-images"></i></a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

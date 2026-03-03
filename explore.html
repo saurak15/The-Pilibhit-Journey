@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stays & Foods - The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Force White Background */
+        body, .nature-theme, .smart-explore {
+            background-color: #ffffff !important;
+            color: #1b4332 !important;
+            margin: 0; padding: 0;
+        }
+
+        .explore-hero { 
+            height: 50vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; 
+        }
+
+        .filter-card {
+            background: #ffffff; padding: 25px; border-radius: 15px; margin-top: -50px; 
+            position: relative; z-index: 10; display: flex; align-items: center; gap: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 1px solid #eee;
+        }
+
+        .smart-select {
+            flex: 1; padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-family: 'Poppins'; 
+            font-weight: 600; color: #1b4332; background: #fdfdfd;
+        }
+
+        .recommendation-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 60px 0;
+        }
+
+        .rec-column h3 {
+            margin-bottom: 25px; color: #1b4332; border-left: 5px solid #2d6a4f; padding-left: 15px;
+        }
+
+        /* Card Layout */
+        .rec-card {
+            background: #ffffff; border-radius: 15px; overflow: hidden; margin-bottom: 20px;
+            border: 1px solid #e8f0eb; transition: 0.3s; display: flex; align-items: center; gap: 20px;
+            padding: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+        }
+
+        .rec-card:hover { transform: translateY(-5px); border-color: #2d6a4f; }
+        .rec-card img { width: 110px; height: 110px; object-fit: cover; border-radius: 12px; }
+
+        .rec-info h4 { color: #1b4332; margin: 0; font-size: 1.1rem; }
+        .price-tag { color: #2d6a4f; font-weight: 700; font-size: 0.95rem; margin: 5px 0 10px 0; }
+
+        /* Professional Buttons */
+        .btn-book-now {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #2d6a4f !important; /* Green */
+            color: #ffffff !important;
+            text-decoration: none !important;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: 0.3s;
+            border: 1px solid #2d6a4f;
+            text-align: center;
+        }
+
+        .btn-book-now:hover {
+            background-color: #ffffff !important;
+            color: #2d6a4f !important;
+            box-shadow: 0 5px 15px rgba(45, 106, 79, 0.2);
+        }
+
+        .view-details-btn {
+            font-size: 0.85rem; color: #666; text-decoration: underline; cursor: pointer;
+        }
+
+        /* Modal */
+        .modal { 
+            display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; 
+            background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(5px); 
+        }
+        .modal-content { 
+            background: #ffffff; margin: 5% auto; padding: 30px; width: 50%; border-radius: 20px; 
+            position: relative; border-top: 8px solid #2d6a4f;
+        }
+    </style>
+</head>
+<body class="nature-theme">
+
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+    <section class="details-hero explore-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1500');">
+        <div class="hero-text">
+            <h1 class="animate-up">STAYS & <span>FOODS</span></h1>
+            <p><i class="fas fa-utensils"></i> Discover the finest hospitality in Pilibhit.</p>
+        </div>
+    </section>
+
+    <section class="smart-explore">
+        <div class="container">
+            <div class="filter-card">
+                <div class="filter-header">
+                    <i class="fas fa-filter"></i>
+                    <label style="font-weight: 700; margin-left: 10px;">Filter Destination:</label>
+                </div>
+                <select id="smartDest" class="smart-select" onchange="updateRecommendations()">
+                    <option value="Chuka Beach">Chuka Beach (Eco-Tourism)</option>
+                    <option value="Tiger Reserve">Pilibhit Tiger Reserve (Wildlife)</option>
+                    
+                </select>
+            </div>
+
+            <div class="recommendation-grid">
+                <div class="rec-column">
+                    <h3><i class="fas fa-bed"></i> Recommended Stays</h3>
+                    <div id="hotelResults" class="card-stack"></div>
+                </div>
+                <div class="rec-column">
+                    <h3><i class="fas fa-hamburger"></i> Famous Eateries</h3>
+                    <div id="foodResults" class="card-stack"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="detailsModal" class="modal">
+        <div class="modal-content animate-zoom">
+            <span class="close-btn" onclick="closeModal()" style="float:right; cursor:pointer; font-size:24px;">&times;</span>
+            <div id="modalData"></div>
+        </div>
+    </div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script>
+        const explorationData = {
+            "Chuka Beach": {
+                hotels: [
+                    { name: "Chuka Bamboo Huts", img: "images/chuka6.jpeg", price: "₹4,000", desc: "Eco-friendly huts at the beach shore." },
+                    { name: "Forest Rest House", img: "images/chuka beach2.jpeg", price: "₹2,200", desc: "Official government rest house inside the core forest area." }
+                ],
+                food: [
+                    { name: "Local Tharu Canteen", img: "images/restorant.jpg", price: "₹250/thali", desc: "Authentic local flavors served fresh." }
+                ]
+            },
+            "Tiger Reserve": {
+                hotels: [
+                    { name: "Royal Kingdom Resort", img: "images/royalkingdom.webp", price: "₹6,500", desc: "Luxury resort with pool and safari desk." }
+                ],
+                food: [
+                    { name: "Jungle Grill", img: "images/restorant.jpg", price: "₹800 for two", desc: "Multi-cuisine dining with forest view." }
+                ]
+            },
+            
+            
+        };
+
+        function updateRecommendations() {
+            const dest = document.getElementById('smartDest').value;
+            const hotelContainer = document.getElementById('hotelResults');
+            const foodContainer = document.getElementById('foodResults');
+            
+            // Clear previous results
+            hotelContainer.innerHTML = '';
+            foodContainer.innerHTML = '';
+
+            // Hotels Logic
+            explorationData[dest].hotels.forEach(h => {
+                hotelContainer.innerHTML += `
+                    <div class="rec-card animate-up">
+                        <img src="${h.img}" alt="${h.name}">
+                        <div class="rec-info">
+                            <h4>${h.name}</h4>
+                            <p class="price-tag">${h.price} / person</p>
+                            <div style="display:flex; gap:12px; align-items:center;">
+                                <a href="booking.html" class="btn-book-now">Book Now</a>
+                                <span class="view-details-btn" onclick="showDetails('${h.name}', '${dest}', 'hotels')">Details</span>
+                            </div>
+                        </div>
+                    </div>`;
+            });
+
+            // Food Logic
+            explorationData[dest].food.forEach(f => {
+                foodContainer.innerHTML += `
+                    <div class="rec-card animate-up">
+                        <img src="${f.img}" alt="${f.name}">
+                        <div class="rec-info">
+                            <h4>${f.name}</h4>
+                            <p class="price-tag">${f.price}</p>
+                            <span class="view-details-btn" onclick="showDetails('${f.name}', '${dest}', 'food')">View Details</span>
+                        </div>
+                    </div>`;
+            });
+        }
+
+        function showDetails(name, dest, type) {
+            const item = explorationData[dest][type].find(i => i.name === name);
+            document.getElementById('modalData').innerHTML = `
+                <img src="${item.img}" style="width:100%; border-radius:10px; height:250px; object-fit:cover;">
+                <h2 style="color:#2d6a4f; margin-top:15px;">${item.name}</h2>
+                <p style="color:#555;">${item.desc}</p>
+                <h3 style="color:#1b4332">Price: ${item.price}</h3>
+                <div style="margin-top:20px;">
+                    ${type === 'hotels' ? '<a href="booking.html" class="btn-book-now">Proceed to Booking</a>' : ''}
+                    <button onclick="closeModal()" style="padding:10px 20px; border:none; border-radius:6px; cursor:pointer; margin-left:10px;">Close</button>
+                </div>
+            `;
+            document.getElementById('detailsModal').style.display = "block";
+        }
+
+        function closeModal() { document.getElementById('detailsModal').style.display = 'none'; }
+        
+        window.onload = updateRecommendations;
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('detailsModal')) closeModal();
+        }
+    </script>
+</body>
+</html>

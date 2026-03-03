@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiger Reserve - The Pilibhit Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="nature-theme">
+<header class="navbar">
+    <div class="logo">
+    <a href="index.html" class="logo-container">
+        <div class="logo-icon">
+            <i class="fas fa-mountain-sun"><img src="images/tiger logo.png" alt="" ></i>
+        </div>
+        <div class="logo-text">
+            <span class="logo-top">The Pilibhit</span>
+            <span class="logo-bottom">Journey</span>
+        </div>
+    </a>
+</div>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Explore <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="wildlife.html">Safari Dashboard</a>
+                    <a href="chuka.html">Chuka Beach</a>
+                    <a href="kingdom.html">Resort</a>
+                    <a href="temple.html">Heritage Walk</a>
+                </div>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="explore.html">Stay & Food</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="nav-btn">Helpdesk</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+    <section class="details-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/tigereserve56.webp');">
+        <div class="hero-text">
+            <h1>TIGER RESERVE</h1>
+            <p><i class="fas fa-paw"></i> Mustafabad Main Gate, Pilibhit</p>
+            <p class="fade-in">Experience the Roar of the Terai. Home to the Majestic Royal Bengal Tiger.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="details-grid">
+            <div class="main-info">
+                <h2>The Wild Territory</h2>
+                <p>Pilibhit Tiger Reserve (PTR) is one of the finest examples of the Terai ecosystem. With over 65+ Tigers, it offers a raw and authentic jungle experience. The reserve is famous for its diverse landscape—from dense Sal forests to vast tall grasslands (Terai). </p>
+                <p>Located in Uttar Pradesh's Terai region, Pilibhit Tiger Reserve was formally notified in June 2014 (as India's 45th/46th) after being established in 2008 from former timber-yielding reserved forests. Known for its high tiger population and Chuka beach, it achieved international fame in 2020 by winning the TX2 award for doubling its tiger population in just four years. 
+<hr>
+<b>Key Historical Points: </b> <br>
+  <b>Pre-Independence/Early 2000s:</b> The area served as a hunting ground for Oudh royal families and was later managed as a reserved forest under the British Raj and Uttar Pradesh Forest Department. <br>
+ <b>2008 Proposal:</b> <br> A formal proposal to create a dedicated tiger reserve was sent to the Government of India.
+ <b>2014 Official Notification:</b> <br> Officially declared as a Tiger Reserve, becoming one of India's premier tiger habitats.
+ <b>2020 TX2 Award:</b> <br>Received the prestigious international TX2 award for doubling its tiger population in four years. <br>
+ <b>Geography:</b> <br> Located in Pilibhit and Shahjahanpur districts along the Indo-Nepal border, forming part of the Terai Arc Landscape.</p>
+                <div class="quick-facts">
+                    <div class="fact-item">
+                        <i class="fas fa-binoculars"></i>
+                        <h4>Best Sighting</h4>
+                        <p>Mustafabad & Mahof Range (Peak Sighting)</p>
+                    </div>
+                    <div class="fact-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Safari Shifts</h4>
+                        <p>Morning (6:30 AM) & Evening (2:30 PM)</p>
+                    </div>
+                </div>
+
+                <h3>Key Wildlife to Track</h3>
+                <ul>
+                    <li><strong>Royal Bengal Tiger:</strong> The undisputed king of Pilibhit.</li>
+                    <li><strong>Leopard:</strong> Frequently spotted in the Barahi range.</li>
+                    <li><strong>Swamp Deer (Barasingha):</strong> Found in the wet grasslands.</li>
+                    <li><strong>Great Hornbill:</strong> A treat for bird watchers in the canopy.</li>
+                </ul>
+            </div>
+
+            <aside class="sidebar">
+    <div class="travel-card nav-tracker animate-up">
+        <h3><i class="fas fa-route"></i> Live Route Finder</h3>
+        <p>Get the best route from your current location to Pilibhit Tiger Reserve.</p>
+        
+        <div class="location-status active" id="locStatus">
+            <i class="fas fa-location-dot"></i> GPS Tracker Active
+        </div>
+
+        <button 
+            onclick="getDirections(28.6186, 79.9142, 'Mustafabad Main Gate')" 
+            class="map-btn-premium">
+            Open in Google Maps <i class="fas fa-map-location-dot"></i>
+        </button>
+
+        <div class="quick-links-geo">
+            <p><strong>Target:</strong> Mustafabad Main Gate</p>
+            <p id="distDisplay"><strong>Status:</strong> Tap button for Navigation</p>
+        </div>
+    </div>
+</aside>
+
+        </div>
+    </div>
+
+    <section class="proximity-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Wildlife <span>Stays & Dining</span></h2>
+                <p>Jungle ke beech rehne aur local Terai thali ka anand lein.</p>
+            </div>
+            <div class="proximity-grid">
+                <div class="prox-card">
+                    <div class="prox-img">
+                        <img src="images/HUT1.webp" alt="Tiger Den">
+                        <span class="prox-tag">Stay</span>
+                    </div>
+                    <div class="prox-details">
+                        <h4>The Tiger Den Resort</h4>
+                        <p><i class="fas fa-star"></i> 4.8 | Near Main Gate</p>
+                        <p class="desc">Luxury rooms with bonfire and jungle safari assistance.</p>
+                        <span class="prox-price">₹4,500 / Night</span>
+                    </div>
+                </div>
+                <div class="prox-card">
+                    <div class="prox-img">
+                        <img src="images/restorant.jpg" alt="Local Food">
+                        <span class="prox-tag">Food</span>
+                    </div>
+                    <div class="prox-details">
+                        <h4>Mustafabad Dhaba</h4>
+                        <p><i class="fas fa-utensils"></i> Famous for Desi Ghee Thali</p>
+                        <p class="desc">Authentic local food loved by tourists and forest officers.</p>
+                        <span class="prox-price">Avg ₹300 / Person</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chuka-gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Glimpses of the <span>Wild Heart</span></h2>
+                <p>Captured moments by our wildlife photographers.</p>
+            </div>
+            <div class="photo-reel">
+                <div class="reel-item">
+                    <img src="images/tiger4.jpg" alt="Tiger Sighting">                   
+                </div>
+                <div class="reel-item">
+                    <img src="images/pilibhit-tiger-reserve.webp" alt="Landscape">
+                </div>
+                <div class="reel-item">
+                    <img src="images/peacock1.webp" alt="Safari">
+                </div>
+                <div class="reel-item">
+                    <img src="images/safar1.webp" alt="Tiger Sighting">
+                </div>
+                <div class="reel-item">
+                    <img src="images/safari3.jpeg" alt="Landscape">
+                </div>
+                <div class="reel-item">
+                    <img src="images/owl.jpeg" alt="Safari">
+                </div>
+                <div class="reel-item">
+                    <img src="images/snake1.jpeg" alt="Tiger Sighting">
+                </div>
+                <div class="reel-item">
+                    <img src="images/wild.jpg" alt="Landscape">
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="pricing-section container">
+        <h2>Safari Charges (Approx.)</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <i class="fas fa-shuttle-van"></i>
+                <h4>Gypsy Safari</h4>
+                <p><strong>₹2500 - ₹3500</strong> per vehicle</p>
+            </div>
+            <div class="price-card">
+                <i class="fas fa-user-shield"></i>
+                <h4>Guide Fee</h4>
+                <p><strong>₹500</strong> per session</p>
+            </div>
+        </div>
+        <p class="note">*Rates may vary based on seasons and government updates.*</p>
+    </section>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pilibhit<span>Journey</span></h3>
+            <p>Exploring the unexplored. Pilibhit Journey is your premium digital guide to the tiger reserve, heritage sites, and local culture of the Terai region.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wildlife.html">Safari Dashboard</a></li>
+                <li><a href="booking.html">Book Your Hotel</a></li>
+                <li><a href="gallery.html">Photo Gallery</a></li>
+                <li><a href="contact.html">Emergency Help</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Must Visit</h4>
+            <ul>
+                <li><a href="chuka.html">Chuka Beach</a></li>
+                <li><a href="heritage.html">Jama Masjid</a></li>
+                <li><a href="gomti.html">Gomat Taal</a></li>
+                <li><a href="wildlife.html">Tiger Festival</a></li>
+                <li><a href="explore.html">Stay & Food</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Reach Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Station Road, Pilibhit, UP 262001</p>
+            <p><i class="fas fa-envelope"></i> contact@pilibhitjourney.com</p>
+            <p><i class="fas fa-phone"></i> +91-5882-XXXXXX</p>
+            <div class="govt-badge">
+                <i class="fas fa-shield-alt"></i> UP Tourism Verified
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Pilibhit Journey | Academic Project for NIELIT O-Level</p>
+        <p>Created with <i class="fas fa-heart" style="color: #e74c3c;"></i> by <strong>Team : SGD</strong></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+    
+       
+
+</body>
+</html>
